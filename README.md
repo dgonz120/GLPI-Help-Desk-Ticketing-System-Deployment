@@ -45,7 +45,7 @@ The host-only interface was used to access the GLPI web application from the hos
 
 **Network Interface Configuration**
 
-<!-- Screenshot: PDF Page 1 — Terminal showing ip addr output and eth0/eth1 addresses. -->
+<img width="975" height="768" alt="image" src="https://github.com/user-attachments/assets/4a2c6e21-db94-45bd-a377-7b067f61db70" />
 
 ---
 
@@ -61,7 +61,7 @@ This ensured that the package manager had access to the latest available package
 
 **Package List Update**
 
-<!-- Screenshot: PDF Page 2 — Terminal showing successful apt update and package installation beginning. -->
+<img width="975" height="547" alt="image" src="https://github.com/user-attachments/assets/4a7f7099-d304-4f3b-87bb-75d5126e30e2" />
 
 ---
 
@@ -77,7 +77,7 @@ The installation included Docker Engine and its required dependencies.
 
 **Docker Engine Installation**
 
-<!-- Screenshot: PDF Page 2 — Terminal showing docker.io installation and package dependencies. -->
+<img width="975" height="679" alt="image" src="https://github.com/user-attachments/assets/71f84ae4-8f95-4a84-a624-38f582c56ae5" />
 
 ---
 
@@ -97,7 +97,7 @@ docker --version
 
 **Docker Service and Version Verification**
 
-<!-- Screenshot: PDF Page 2 — Terminal showing Docker service activation and Docker version 28.5.2. -->
+<img width="969" height="230" alt="image" src="https://github.com/user-attachments/assets/aaa830b0-52e2-4c8d-a9f9-b4f062f942ea" />
 
 ---
 
@@ -117,7 +117,7 @@ docker-compose --version
 
 **Docker Compose Installation**
 
-<!-- Screenshot: PDF Page 3 — Terminal showing Docker Compose installation and package setup. -->
+<img width="975" height="576" alt="image" src="https://github.com/user-attachments/assets/151bb25c-35ee-4d63-bf3d-18c2f74627e3" />
 
 ---
 
@@ -139,11 +139,13 @@ docker ps
 
 **Docker Installation Test**
 
-<!-- Screenshot: PDF Page 3 — Terminal displaying the Hello from Docker! confirmation message. -->
+<img width="975" height="615" alt="image" src="https://github.com/user-attachments/assets/26a76b24-219f-49a1-85fe-19fa8ac3431c" />
+
 
 **Docker Container Verification**
 
-<!-- Screenshot: PDF Page 4 — Terminal showing docker ps and Docker Compose version output. -->
+<img width="970" height="108" alt="image" src="https://github.com/user-attachments/assets/b7015d0f-4438-41ac-9c96-e3383a279f06" />
+
 
 ---
 
@@ -159,7 +161,8 @@ The user must log out and back in, or start a new session, for the group members
 
 **Docker Group Configuration**
 
-<!-- Screenshot: PDF Page 3 — Terminal showing the usermod command. -->
+<img width="975" height="75" alt="image" src="https://github.com/user-attachments/assets/824864da-477f-4c14-9f82-b15e8bb53dee" />
+
 
 ---
 
@@ -180,7 +183,9 @@ pwd
 
 **Help Desk Project Directory**
 
-<!-- Screenshot: PDF Page 4 — Terminal showing mkdir, cd, and pwd output for /home/dgonz/helpdesk-lab. -->
+<img width="961" height="89" alt="image" src="https://github.com/user-attachments/assets/3f94cace-d00b-4c9f-89c9-1afa29038ff8" />
+<img width="975" height="101" alt="image" src="https://github.com/user-attachments/assets/f9a2e695-e2d9-43c0-b474-c29f255af566" />
+
 
 ---
 
@@ -211,7 +216,8 @@ The database hostname was set to `db`, corresponding to the MariaDB service name
 
 **Environment Variables Configuration**
 
-<!-- Screenshot: PDF Page 4 — .env file open in Nano showing the GLPI and MariaDB environment variables. Redact all passwords before publishing. -->
+<img width="975" height="78" alt="image" src="https://github.com/user-attachments/assets/a0bf461d-778c-4d27-97f4-4a7bfce3ec53" />
+<img width="975" height="244" alt="image" src="https://github.com/user-attachments/assets/f54f72a4-3a6e-45f0-832a-fd74058cbe9c" />
 
 **Security Note:** The actual `.env` file must not be uploaded to GitHub. A sanitized `.env.example` file should be included instead.
 
@@ -270,7 +276,9 @@ Port `8080` on the Kali Linux virtual machine was mapped to port `80` inside the
 
 **Docker Compose Configuration**
 
-<!-- Screenshot: PDF Page 5 — Nano displaying the docker-compose.yml configuration, including MariaDB, GLPI, port mapping, and persistent volumes. -->
+<img width="975" height="84" alt="image" src="https://github.com/user-attachments/assets/54555236-3e12-4c89-a448-845900565771" />
+<img width="975" height="759" alt="image" src="https://github.com/user-attachments/assets/e0440165-1d15-4705-8986-21bf5c271edf" />
+
 
 ---
 
@@ -290,7 +298,8 @@ The directory contained:
 
 **Project File Verification**
 
-<!-- Screenshot: PDF Page 5 — Terminal showing ls -la output with docker-compose.yml and .env. -->
+<img width="975" height="198" alt="image" src="https://github.com/user-attachments/assets/4415c93d-2636-4949-bceb-b26f29c0b8eb" />
+
 
 ---
 
@@ -308,7 +317,8 @@ The deployment process downloaded the GLPI and MariaDB images and initialized th
 
 **Docker Compose Deployment**
 
-<!-- Screenshot: PDF Page 6 — Terminal showing docker-compose up -d and image download progress. -->
+<img width="975" height="1013" alt="image" src="https://github.com/user-attachments/assets/7f0551f1-74d2-4a43-9c92-e0d6250cddaa" />
+
 
 ---
 
@@ -331,7 +341,8 @@ The GLPI container was configured to expose port `8080` on the host, while Maria
 
 **Running Docker Containers**
 
-<!-- Screenshot: PDF Page 6 — Terminal showing both helpdesk-glpi and helpdesk-db containers running. -->
+<img width="975" height="232" alt="image" src="https://github.com/user-attachments/assets/98f98711-7eb6-47ee-ab51-6d1996864c67" />
+
 
 ---
 
@@ -349,7 +360,8 @@ The application waited until the MariaDB service became available before proceed
 
 **GLPI Container Initialization**
 
-<!-- Screenshot: PDF Page 7 — Terminal showing GLPI directory creation, database readiness checks, and automatic installation. -->
+<img width="975" height="1074" alt="image" src="https://github.com/user-attachments/assets/b308d8d9-7cc4-4e6f-a61e-5b9c50bf6e1b" />
+
 
 ---
 
@@ -367,7 +379,8 @@ Some system-level warnings appeared during initialization, but the database file
 
 **MariaDB Database Initialization**
 
-<!-- Screenshot: PDF Page 8 — Terminal showing MariaDB initialization logs, database file creation, and InnoDB startup. -->
+<img width="975" height="1052" alt="image" src="https://github.com/user-attachments/assets/91a051fd-19cb-49a4-b5e8-c41d3b92b0d5" />
+
 
 ---
 
@@ -385,7 +398,8 @@ The GLPI authentication page confirmed that the web application was accessible t
 
 **GLPI Authentication Page**
 
-<!-- Screenshot: PDF Page 9 — Browser showing the GLPI login page. -->
+<img width="975" height="662" alt="image" src="https://github.com/user-attachments/assets/4923db49-7adf-4379-b400-679b47151999" />
+
 
 ---
 
@@ -405,7 +419,8 @@ The dashboard served as the central interface for managing the simulated IT supp
 
 **GLPI Administrative Dashboard**
 
-<!-- Screenshot: PDF Page 9 — Browser showing the GLPI dashboard and initial security warning about changing the default password. -->
+<img width="975" height="654" alt="image" src="https://github.com/user-attachments/assets/6dd8a567-0a2e-4064-99a8-8deb8ef9d1a1" />
+
 
 ---
 
@@ -421,7 +436,8 @@ These accounts represented different users who could submit IT support requests.
 
 **GLPI User Management**
 
-<!-- Screenshot: PDF Page 10 — Administration → Users showing the configured GLPI user accounts. -->
+<img width="975" height="598" alt="image" src="https://github.com/user-attachments/assets/fc183e17-f007-48fa-8b4d-fd7542178582" />
+
 
 ---
 
@@ -442,7 +458,8 @@ Groups provide a way to organize users and support responsibilities within the G
 
 **Organizational Group Configuration**
 
-<!-- Screenshot: PDF Page 10 — Administration → Groups showing IT Support, Human Resources, Finance, and Operations. -->
+<img width="975" height="361" alt="image" src="https://github.com/user-attachments/assets/4b222863-d14a-4dbe-aa48-24c6e7584d7c" />
+
 
 ---
 
@@ -466,7 +483,8 @@ These categories helped organize tickets and provided a consistent classificatio
 
 **ITIL Category Configuration**
 
-<!-- Screenshot: PDF Page 10 — Setup → Dropdowns → ITIL Categories showing the seven configured categories. -->
+<img width="975" height="373" alt="image" src="https://github.com/user-attachments/assets/bcc52699-e796-4706-bbe7-659e97da795c" />
+
 
 ---
 
@@ -495,7 +513,8 @@ The scenarios were intentionally selected to be simple enough to reproduce in a 
 
 **Creating Support Tickets**
 
-<!-- Screenshot: PDF Pages 11–12 — GLPI ticket creation screens showing ticket descriptions and configuration fields. -->
+<img width="975" height="602" alt="image" src="https://github.com/user-attachments/assets/e4179bef-a518-4972-b583-ed9970c5381e" />
+
 
 ---
 
@@ -521,7 +540,8 @@ Account access was restored by following the authorized password reset procedure
 
 **Windows Login Issue – Ticket Resolution**
 
-<!-- Screenshot: PDF Page 13 — Ticket detail showing Unable to log into Windows, investigation, resolution, and ticket information. -->
+<img width="975" height="613" alt="image" src="https://github.com/user-attachments/assets/62cd2ecc-7897-4c8b-a691-3620a6c56e46" />
+
 
 ---
 
@@ -549,7 +569,8 @@ The appropriate DNS configuration was restored and the connection was tested aga
 
 **Network Connectivity – Ticket Resolution**
 
-<!-- Screenshot: PDF Page 14 — Ticket detail showing the Network Connectivity ticket, investigation, resolution, and Solved status. -->
+<img width="975" height="603" alt="image" src="https://github.com/user-attachments/assets/58ef0967-b789-4ab2-a059-76ae42b0c042" />
+
 
 ---
 
@@ -575,7 +596,7 @@ The employee was advised not to interact with the message or provide credentials
 
 **Suspicious Email – Ticket Resolution**
 
-<!-- Screenshot: PDF Page 14 — Ticket detail showing Suspicious email requesting account verification, investigation, resolution, and Solved status. -->
+<img width="975" height="611" alt="image" src="https://github.com/user-attachments/assets/34b4765c-6820-47a4-93d2-b53625d619a5" />
 
 ---
 
@@ -601,7 +622,8 @@ An unnecessary application was closed, and resource utilization improved. The wo
 
 **Computer Performance – Ticket Resolution**
 
-<!-- Screenshot: PDF Page 15 — Ticket detail showing Computer running unusually slowly, investigation, resolution, and Medium priority. -->
+<img width="975" height="597" alt="image" src="https://github.com/user-attachments/assets/fba0398a-3b21-476a-af0f-e3415b2cb5cd" />
+
 
 ---
 
@@ -636,10 +658,6 @@ Knowledge base articles provide employees and support technicians with reusable 
 
 Three articles were created to support the simulated help desk environment.
 
-**GLPI Knowledge Base**
-
-<!-- Screenshot: PDF Page 15 — Tools → Knowledge Base showing the Reporting Phishing Emails article and its contents. -->
-
 ---
 
 ### 2. Article #001 – Reporting Phishing Emails
@@ -663,7 +681,8 @@ Three articles were created to support the simulated help desk environment.
 
 **Reporting Phishing Emails Article**
 
-<!-- Screenshot: PDF Page 15 — Knowledge Base article showing employee instructions and IT response procedures. -->
+<img width="975" height="539" alt="image" src="https://github.com/user-attachments/assets/b82fa5e2-3852-400a-8014-af13e1340dcf" />
+
 
 ---
 
@@ -692,7 +711,8 @@ If connectivity cannot be restored, document the findings and escalate the issue
 
 **Troubleshooting Network Connectivity Article**
 
-<!-- Screenshot: PDF Page 16 — Knowledge Base article showing symptoms, troubleshooting steps, and escalation instructions. -->
+<img width="975" height="540" alt="image" src="https://github.com/user-attachments/assets/3500f39a-c22c-42da-83b6-089971d7c06f" />
+
 
 ---
 
@@ -715,7 +735,8 @@ Never request or record a user's actual password in a support ticket.
 
 **Windows Password Reset Process Article**
 
-<!-- Screenshot: PDF Page 16 — Knowledge Base article showing the password reset procedure and security guidance. -->
+<img width="973" height="532" alt="image" src="https://github.com/user-attachments/assets/abd8e091-b409-4daf-bfc2-52d07d76dc14" />
+
 
 ---
 
@@ -733,7 +754,8 @@ This directory was used to keep database backups separate from the main Docker c
 
 **Database Backup Directory**
 
-<!-- Screenshot: PDF Page 17 — Terminal showing the creation of the backups directory. -->
+<img width="970" height="75" alt="image" src="https://github.com/user-attachments/assets/7d48bab4-a3e1-4280-8424-c41b3eab2595" />
+
 
 ---
 
@@ -755,7 +777,8 @@ The database password is requested when prompted.
 
 **GLPI Database Export**
 
-<!-- Screenshot: PDF Page 17 — Terminal showing the mariadb-dump command exporting the GLPI database to backups/glpi-database.sql. Redact the password. -->
+<img width="975" height="126" alt="image" src="https://github.com/user-attachments/assets/cc8fe7ea-212d-4e05-8518-a13c03f46eb5" />
+
 
 ---
 
@@ -777,7 +800,8 @@ The resulting file was approximately 1.2 MB in size.
 
 **Database Backup Verification**
 
-<!-- Screenshot: PDF Page 17 — Terminal showing the SQL backup file size and its contents. Redact any sensitive database information. -->
+<img width="975" height="470" alt="image" src="https://github.com/user-attachments/assets/a298e376-a5ff-497d-bf79-c4f06340e6cd" />
+
 
 ---
 
@@ -793,7 +817,8 @@ The command stopped both services without deleting their persistent volumes.
 
 **Docker Container Shutdown**
 
-<!-- Screenshot: PDF Page 18 — Terminal showing docker-compose stop and both containers changing to Stopped. -->
+<img width="970" height="159" alt="image" src="https://github.com/user-attachments/assets/11468789-e16e-49da-8599-54d2850197d9" />
+
 
 ---
 
@@ -807,7 +832,8 @@ This demonstrated that the GLPI interface depended on the availability of its Do
 
 **GLPI Service Stopped**
 
-<!-- Screenshot: PDF Page 18 — Browser showing that the GLPI page cannot be reached after stopping the containers. -->
+<img width="975" height="595" alt="image" src="https://github.com/user-attachments/assets/f89a152d-44c4-43df-85cf-f5ba3398aa91" />
+
 
 ---
 
@@ -823,7 +849,8 @@ Both containers returned to the running state.
 
 **Docker Container Restart**
 
-<!-- Screenshot: PDF Page 18 — Terminal showing docker-compose start and both helpdesk-glpi and helpdesk-db containers changing to Started. -->
+<img width="975" height="153" alt="image" src="https://github.com/user-attachments/assets/ae4b029b-cc4b-47e3-8ab8-acc6b56073fd" />
+
 
 ---
 
@@ -835,7 +862,8 @@ The authentication page loaded successfully, confirming that the application was
 
 **GLPI Authentication Page After Restart**
 
-<!-- Screenshot: PDF Page 19 — Browser showing the restored GLPI login page. Do not publish exposed credentials. -->
+<img width="975" height="597" alt="image" src="https://github.com/user-attachments/assets/0ccd44bb-1cbc-464d-8f8a-328eab6e8fd3" />
+
 
 ---
 
